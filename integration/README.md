@@ -55,3 +55,22 @@ Tuotantoon tarvitaan suojattu palvelin, tietokanta, yksilölliset tapahtumatunnu
 - PASS paid totals
 
 Staattiset ja erilliset mallilogiikan testit; ei selain-, laite- tai SumUp-verkkotestiä.
+
+## Read-only transaction verifier
+`sumup-verify.mjs` provides a server-side transaction lookup and matching helper, no charge endpoint. It is not deployed or connected to the public frontend. A matched result is not sufficient to settle an invoice without a protected backend, duplicate-transaction constraint and refund checks. No actual SumUp requests made; fetch and timeout are mocked.
+- PASS correct match
+- PASS GET only and correct scope
+- PASS amount mismatch
+- PASS currency mismatch
+- PASS merchant_code mismatch
+- PASS transaction_code mismatch
+- PASS id mismatch
+- PASS timestamp mismatch
+- PASS tip_amount mismatch
+- PASS refunded_amount mismatch
+- PASS PENDING not paid
+- PASS FAILED not paid
+- PASS REFUNDED not paid
+- PASS 404
+- PASS 401 denied
+- PASS zero amount rejected
