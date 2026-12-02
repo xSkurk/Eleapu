@@ -61,21 +61,21 @@ html:not(.js) main:has(#asiakastarinat:target)>#tietoa{display:block}
 @media(prefers-reduced-motion:reduce){.site-header .nav a,.site-header .nav a::after,.site-header .header-booking{transition:none!important}.js .page-view.page-enter{animation:none!important}}
 @media print{.js .page-view.page-enter{animation:none!important}}
 /* Refined panel borders and depth, with clear spacing between actions. */
-.page-view:not(#hallinta) .hero-panel{border-radius:12px;box-shadow:0 12px 30px rgba(7,52,102,.19),0 2px 6px rgba(7,52,102,.09)}
-.page-view:not(#hallinta) .aside,.page-view:not(#hallinta) .notice{border-radius:10px;box-shadow:0 7px 22px rgba(7,52,102,.11),0 2px 5px rgba(7,52,102,.06),inset 0 0 0 1px #cbdceb}
-.page-view:not(#hallinta) .booking-box,.page-view:not(#hallinta) .story-card{border-color:#c6d6e5;border-radius:12px;box-shadow:0 7px 22px rgba(7,52,102,.09),0 2px 5px rgba(7,52,102,.05),inset 0 3px 0 var(--blue)}
-.page-view:not(#hallinta) .story-card{box-shadow:0 7px 22px rgba(7,52,102,.09),0 2px 5px rgba(7,52,102,.05);position:relative}
+.page-view:not(#hallinta) .hero-panel{border-radius:12px;box-shadow:0 10px 24px rgba(7,52,102,.13)}
+.page-view:not(#hallinta) .aside,.page-view:not(#hallinta) .notice{border-radius:10px;box-shadow:0 4px 16px rgba(7,52,102,.065),inset 0 0 0 1px rgba(3,75,158,.09)}
+.page-view:not(#hallinta) .booking-box,.page-view:not(#hallinta) .story-card{border-color:#d3dfea;border-radius:12px;box-shadow:0 5px 18px rgba(7,52,102,.055),inset 0 3px 0 var(--blue)}
+.page-view:not(#hallinta) .story-card{box-shadow:0 5px 18px rgba(7,52,102,.055);position:relative}
 .page-view:not(#hallinta) .story-card::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:var(--blue);pointer-events:none}
-.page-view:not(#hallinta) .button:not(.secondary):not(:disabled){box-shadow:0 3px 9px rgba(7,52,102,.16)}
-.site-header .header-booking{box-shadow:0 3px 9px rgba(7,52,102,.14)}
+.page-view:not(#hallinta) .button:not(.secondary):not(:disabled){box-shadow:0 2px 6px rgba(7,52,102,.10)}
+.site-header .header-booking{box-shadow:0 2px 6px rgba(7,52,102,.12)}
 .aside .aside-actions{display:flex;flex-wrap:wrap;align-items:stretch;gap:12px;margin-top:22px}
 .aside .aside-actions .button{margin:0;max-width:100%;min-width:0;white-space:normal;text-align:center;overflow-wrap:anywhere;flex:0 1 auto}
 .aside .aside-actions .button+.button{margin:0}
 .aside .request-form>.button{margin-top:0}
 @media(max-width:600px){.aside .aside-actions{flex-direction:column;align-items:stretch}.aside .aside-actions .button{width:100%}}
 @media(hover:hover) and (pointer:fine){
-.page-view:not(#hallinta) .button:not(.secondary):not(:disabled):hover,.site-header .header-booking:hover{box-shadow:0 5px 15px rgba(7,52,102,.22)}
-.page-view:not(#hallinta) .hero-panel .panel-link:hover{background:rgba(255,255,255,.09)}
+.page-view:not(#hallinta) .button:not(.secondary):not(:disabled):hover,.site-header .header-booking:hover{box-shadow:0 4px 12px rgba(7,52,102,.17)}
+.page-view:not(#hallinta) .hero-panel .panel-link:hover{background:rgba(255,255,255,.065)}
 }
 @media(prefers-reduced-motion:no-preference){
 .page-view:not(#hallinta) .button:not(:disabled),.site-header .header-booking{transition:background-color 160ms ease,color 160ms ease,border-color 160ms ease,box-shadow 160ms ease}
